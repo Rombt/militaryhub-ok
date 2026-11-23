@@ -116,8 +116,6 @@ class ImageTransferService
             . DIRECTORY_SEPARATOR
             . 'originals'
             . DIRECTORY_SEPARATOR
-            . 'products'
-            . DIRECTORY_SEPARATOR
             . str_replace('/', DIRECTORY_SEPARATOR, $relativePath);
 
         $targetDirectory = dirname($targetPath);

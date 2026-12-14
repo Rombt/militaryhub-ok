@@ -3194,6 +3194,12 @@ input[type="checkbox"]:checked + label .inp-check:before {
 
 /*----------  header ----------------*/
 
+
+.header {
+  overflow-x: clip;
+  overflow-y: visible;
+}
+
 .top_nav {
   position: relative;
 }
